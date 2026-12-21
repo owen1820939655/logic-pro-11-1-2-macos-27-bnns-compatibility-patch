@@ -4,6 +4,6 @@ This patch is intended to address the missing BNNSGraphGetSize symbol when Logic
 
 It targets the tested 11.1.2 build and checks the original framework hash. Other Logic versions require separate adaptation.
 
-The patched copy launched on the tested Mac, but audio processing and ML features have not been validated. A project load also produced an Audio Unit warning, so stability is not established.
+Static patch and signing checks passed, and the patched app launched on the tested Mac. Audio and ML functionality and project stability remain unverified.
 
 Based on the 11.2.2 patch by AlJazariEngineering: https://github.com/AlJazariEngineering/logic-pro-11-macos-27-bnns-fix
